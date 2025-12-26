@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 : START -->
+<div class="page active" id="startPage">
+  <div id="startText">
+    P,gabut Gw Hari Ini<br>
+
+
+    
+  </div>
+  <button class="main-btn" onclick="goToText()">Start</button>
+</div>
+
+<!-- PAGE 2 : ENVELOPE -->
+<div class="page" id="textPage">
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="envelope-top"></div>
+    <div class="envelope-body">
+      <div class="letter">
+        <p>
+          Jadi gua gabut tiba2<br>
+          gw kepikiran lu deh gua<br>
+          gua buat ini, gatau gw lu suka apa gw kasi yang lu suka aaja(yg gw tau aja)<br>
+          wkwkw freak banget gua. intinya itu deh<br>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <button class="main-btn hidden" id="nextBtn" onclick="goToSong()">Next</button>
+</div>
+
+<!-- PAGE 3 : SONG -->
+<div class="page" id="songPage">
+  <div class="song-layout">
+
+    <div class="lyrics">
+      <h1>LANY</h1>
+      <div id="lyricsBox"></div>
+    </div>
+
+    <div class="player">
+      <img src="img/lany.png" alt="album">
+      <div class="song-info">
+        <span class="song-title">Thru These Tears</span>
+        <span class="song-artist">LANY</span>
+      </div>
+      <div class="progress"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
